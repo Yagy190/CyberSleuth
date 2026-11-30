@@ -4,11 +4,26 @@ Member 2: Backend & Data Engineering
 
 Sets up SQLAlchemy engine with PostgreSQL + pgvector extension (or SQLite fallback).
 """
+import os
 from sqlalchemy import create_engine, text
 from sqlalchemy.orm import sessionmaker, DeclarativeBase
 from .config import settings
 
-is_sqlite = settings.DB_URL.startswith("sqlite")
+db_url = settings.DB_URL
+
+# Check if SQLite or verify PostgreSQL connection
+is_sqlite = db_url.startswith("sqlite")
+if not is_sqlite:
+    try:
+        test_engine = create_engine(db_url, pool_pre_ping=True)
+        with test_engine.connect() as conn:
+            pass
+    except Exception as e:
+        # Fallback to local SQLite if PostgreSQL is unreachable (e.g. Vercel serverless demo)
+        print(f"[Database] PostgreSQL unreachable ({e}), falling back to SQLite in /tmp")
+        db_path = "/tmp/cybersleuth.db" if os.path.exists("/tmp") else "cybersleuth.db"
+        db_url = f"sqlite:///{db_path}"
+        is_sqlite = True
 
 engine_kwargs = {"pool_pre_ping": True}
 if is_sqlite:
@@ -17,7 +32,7 @@ else:
     engine_kwargs["pool_size"] = 10
     engine_kwargs["max_overflow"] = 20
 
-engine = create_engine(settings.DB_URL, **engine_kwargs)
+engine = create_engine(db_url, **engine_kwargs)
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
 
 
