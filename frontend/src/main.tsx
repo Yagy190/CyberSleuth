@@ -10,6 +10,7 @@ import Login          from './pages/Login'
 import Dashboard      from './pages/Dashboard'
 import IncidentList   from './pages/IncidentList'
 import IncidentDetail from './pages/IncidentDetail'
+import AlertList      from './pages/AlertList'
 import AppLayout      from './components/AppLayout'
 
 function ProtectedRoute({ children }: { children: React.ReactNode }) {
@@ -35,6 +36,7 @@ function App() {
             <Route index element={<Dashboard />} />
             <Route path="incidents" element={<IncidentList />} />
             <Route path="incidents/:id" element={<IncidentDetail />} />
+            <Route path="alerts" element={<AlertList />} />
           </Route>
         </Routes>
       </BrowserRouter>

@@ -18,6 +18,7 @@ export default function AppLayout() {
 
   const selectedKey = location.pathname === '/' ? '/'
     : location.pathname.startsWith('/incidents') ? '/incidents'
+    : location.pathname.startsWith('/alerts') ? '/alerts'
     : '/'
 
   const menuItems = [

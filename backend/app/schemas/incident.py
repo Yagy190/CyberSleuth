@@ -23,6 +23,7 @@ class IncidentResponse(BaseModel):
     timeline: Optional[List[Dict[str, Any]]]
     mitre_techniques: Optional[List[str]]
     recommendations: Optional[List[str]]
+    analyst_feedback: Optional[str] = None
     created_at: datetime
     updated_at: datetime
 

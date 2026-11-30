@@ -66,6 +66,7 @@ export interface Incident {
   timeline?: SecurityEvent[]
   mitre_techniques?: string[]
   recommendations?: string[]
+  analyst_feedback?: string
   created_at: string
   updated_at: string
 }
