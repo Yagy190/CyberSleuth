@@ -1,4 +1,4 @@
-# 🛡️ CyberSleuth AI — Autonomous Cybersecurity Investigation Platform
+#  CyberSleuth AI — Autonomous Cybersecurity Investigation Platform
 
 Detect. Investigate. Understand. Defend.
 
@@ -7,7 +7,7 @@ Detect. Investigate. Understand. Defend.
 
 ---
 
-## 📌 Table of Contents
+##  Table of Contents
 
 - [Overview](#-overview)
 - [Problem Statement](#-problem-statement)
@@ -32,7 +32,7 @@ Detect. Investigate. Understand. Defend.
 
 ---
 
-## 🚀 Overview
+##  Overview
 
 **CyberSleuth AI** is an intelligent cybersecurity investigation platform designed to assist security analysts in identifying suspicious activities, detecting potential threats, and investigating security incidents.
 
@@ -52,7 +52,7 @@ The platform processes security events, identifies potentially suspicious behavi
 
 The objective is to make security investigation more structured, explainable, and efficient.
 
-## 🎯 Problem Statement
+##  Problem Statement
 
 Modern cybersecurity environments generate enormous amounts of security-related data, including:
 
@@ -73,9 +73,9 @@ Identifying meaningful threats from this information presents several challenges
 
 CyberSleuth aims to address these challenges through an integrated AI-assisted security investigation workflow.
 
-## ✨ Key Features
+##  Key Features
 
-### 1. 🔍 Intelligent Threat Detection
+### 1.  Intelligent Threat Detection
 
 Identifies potentially suspicious security events using deterministic detection rules and anomaly detection techniques.
 
@@ -87,7 +87,7 @@ Detection capabilities include:
 - Unusual security event patterns.
 - Anomaly scoring.
 
-### 2. 🤖 AI-Powered Security Investigation
+### 2.  AI-Powered Security Investigation
 
 Uses a multi-agent investigation workflow to analyze alerts and organize investigation findings.
 
@@ -100,7 +100,7 @@ The workflow includes:
 - Evidence verification.
 - Incident report generation.
 
-### 3. 🧠 Retrieval-Augmented Generation (RAG)
+### 3.  Retrieval-Augmented Generation (RAG)
 
 Integrates a cybersecurity knowledge base based on MITRE ATT&CK techniques.
 
@@ -113,7 +113,7 @@ The retrieval system combines:
 
 This provides contextual security knowledge to support AI-assisted investigations.
 
-### 4. 📊 Interactive Security Dashboard
+### 4.  Interactive Security Dashboard
 
 Provides a centralized interface for monitoring and investigating security events.
 
@@ -126,11 +126,11 @@ The frontend includes:
 - Investigation reports.
 - Authentication interface.
 
-### 5. 🕸️ Incident Relationship Visualization
+### 5.  Incident Relationship Visualization
 
 Uses React Flow to visualize relationships between investigation entities and events through graph-based representations.
 
-### 6. 📄 Automated Incident Reports
+### 6. Automated Incident Reports
 
 Generates structured investigation reports containing:
 
@@ -141,19 +141,19 @@ Generates structured investigation reports containing:
 - Confidence information.
 - Recommended defensive actions.
 
-### 7. 🧪 Synthetic Security Dataset
+### 7.  Synthetic Security Dataset
 
 Includes synthetic security events for testing detection and investigation workflows.
 
 The dataset contains benign events, suspicious scenarios, malformed records, and adversarial instruction-like log content.
 
-### 8. 🔐 Authentication and Access Control
+### 8.  Authentication and Access Control
 
 Implements JWT-based authentication for protected backend endpoints.
 
 ---
 
-## 🏗️ System Architecture
+##  System Architecture
 
 CyberSleuth follows a modular architecture consisting of a frontend, backend, AI investigation layer, machine learning components, and database.
 
@@ -192,7 +192,7 @@ flowchart TD
 
 ---
 
-## 🧠 AI and Machine Learning
+##  AI and Machine Learning
 
 CyberSleuth combines traditional machine learning with AI-assisted investigation.
 
@@ -243,7 +243,7 @@ The prediction pipeline loads the trained model and generates benign or suspicio
 
 ---
 
-## 📚 RAG Implementation
+##  RAG Implementation
 
 CyberSleuth incorporates Retrieval-Augmented Generation to provide contextual cybersecurity knowledge during investigations.
 
@@ -312,7 +312,7 @@ The built-in knowledge base includes MITRE ATT&CK techniques such as:
 
 ---
 
-## 🤖 Multi-Agent Investigation Workflow
+##  Multi-Agent Investigation Workflow
 
 One of the core components of CyberSleuth is its LangGraph-inspired multi-agent investigation architecture.
 
@@ -369,7 +369,7 @@ When configured with a Gemini API key and the required optional dependencies, th
 
 ---
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 ### Frontend
 
@@ -424,7 +424,7 @@ When configured with a Gemini API key and the required optional dependencies, th
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 CyberSleuth/
@@ -503,7 +503,7 @@ CyberSleuth/
 
 ---
 
-## ⚙️ Getting Started
+##  Getting Started
 
 Follow these steps to run CyberSleuth locally.
 
@@ -627,7 +627,7 @@ http://localhost:8000/docs
 
 ---
 
-## 🔐 Environment Configuration
+##  Environment Configuration
 
 The backend uses environment variables for database configuration, authentication, and AI integration.
 
@@ -673,7 +673,7 @@ The optional Sentence Transformer and Gemini integrations require their correspo
 
 ---
 
-## 🐳 Running with Docker
+##  Running with Docker
 
 CyberSleuth includes Dockerfiles and a Docker Compose configuration for running the frontend, backend, and PostgreSQL database together.
 
@@ -818,7 +818,7 @@ See the dataset documentation:
 
 ---
 
-## ☁️ Deployment
+##  Deployment
 
 CyberSleuth includes a Vercel deployment configuration.
 
@@ -868,7 +868,7 @@ Review the deployment configuration and runtime compatibility before publishing 
 
 ---
 
-## 🔒 Security Considerations
+##  Security Considerations
 
 CyberSleuth is designed as a defensive cybersecurity research and investigation project.
 
@@ -888,7 +888,7 @@ AI-generated investigation reports should assist human analysts, not replace sec
 
 ---
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 Potential directions for extending CyberSleuth include:
 
@@ -907,7 +907,7 @@ Potential directions for extending CyberSleuth include:
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions, suggestions, and improvements are welcome.
 
@@ -940,7 +940,7 @@ Please ensure that sensitive credentials and private security data are not inclu
 
 ---
 
-## 📜 License
+##  License
 
 This project is distributed under the **Eclipse Public License 2.0 (EPL-2.0)**.
 
@@ -948,7 +948,7 @@ See the [LICENSE](LICENSE) file for the complete license terms.
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Yagy190**
 
@@ -957,11 +957,3 @@ GitHub: [@Yagy190](https://github.com/Yagy190)
 Project: [CyberSleuth AI](https://github.com/Yagy190/CyberSleuth)
 
 ---
-
-\<p align="center">
-&#x20; \<b>CyberSleuth AI — Making Cybersecurity Investigation Smarter.\</b>
-\</p>
-
-\<p align="center">
-&#x20; ⭐ If you find this project interesting, consider giving the repository a star!
-\</p>
